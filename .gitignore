@@ -2,4 +2,5 @@
 Thumbs.db
 .idea/
 .vscode/
-
+.local-tools/
+cv-extract/
