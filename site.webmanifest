@@ -1,0 +1,16 @@
+{
+  "name": "Ram Narayan Shrestha",
+  "short_name": "Ram Shrestha",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#8b5cf6",
+  "description": "Assistant Professor at Kathmandu University School of Management (KUSOM). PhD in Economics.",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
