@@ -1,22 +1,22 @@
 var addressPoints = [
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.4893335,
-    -0.14405508452768728
+    "Migration and agrarian change in Nepal Plains<br />Annual Kathmandu Conference on Nepal & Himalaya; Kathmandu, Nepal",
+    27.708317,
+    85.3205817
   ],
   [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
+    "Changing dimension of migration<br />National Labour and Employment Conference (MOLESS); Kathmandu, Nepal",
+    27.708317,
+    85.3205817
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536909,
-    -118.242766
+    "Issues of international labor migration: a case of Nepal<br />International Symposium on Contemporary Issues in South Asian Region (University of Delhi); Delhi, India",
+    28.6138954,
+    77.2090057
   ],
   [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7792588,
-    -122.4193286
+    "Migrant husbands and left-behind wives: effect of spousal separation on subjective well-being of young Nepali women<br />World Social Science Forum 2018; Fukuoka, Japan",
+    33.6251241,
+    130.6180016
   ]
 ];
